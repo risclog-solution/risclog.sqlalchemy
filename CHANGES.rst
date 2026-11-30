@@ -8,6 +8,9 @@ Change log for risclog.sqlalchemy
 - deps: update dependencies
   (https://redmine.risclog.de/issues/46028)
 
+- deps: update dependencies
+  (https://redmine.risclog.de/issues/46605)
+
 9.1.1 (2026-10-13)
 ==================
 
